@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+vault/
+temp_audio/
+secret.key
+*.wav
+*.enc
