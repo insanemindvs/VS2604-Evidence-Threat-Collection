@@ -47,4 +47,4 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python decrypt_verify.py <evidence_YYYYMMDD_HHMMSS.wav.enc>")
         sys.exit(1)
-    verify_and_decrypt(sys.argv[1])
+    verify_and_decrypt(sys.argv[1]) 
