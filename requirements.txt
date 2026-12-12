@@ -1,0 +1,8 @@
+sounddevice
+numpy
+scipy
+faster-whisper
+openai
+cryptography
+torch
+transformers
