@@ -4,4 +4,4 @@ vault/
 temp_audio/
 secret.key
 *.wav
-*.enc
+*.enc 
