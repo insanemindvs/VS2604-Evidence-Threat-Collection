@@ -19,7 +19,7 @@ from scipy.io import wavfile
 from scipy.signal import resample
 from transformers import ASTFeatureExtractor, ASTForAudioClassification
 
-# ================= CONFIGURATION =================
+# ================= CONFIGURATION ================= 
 SAMPLE_RATE = 16000
 WINDOW_SECONDS = 10          # Analysis window (matches AST native 10s)
 STEP_SECONDS = 5             # Live mic evaluates every 5s (50% overlap, zero blind spots)
